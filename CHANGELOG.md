@@ -2,6 +2,20 @@
 
 Changelog of rimfrost-service-sid.
 
+## 0.2.0 (2026-12-28)
+
+### Features
+
+-  lägg till dep-check workflow för interna beroenden ([9b38d](https://github.com/Forsakringskassan/rimfrost-service-sid/commit/9b38d8a7e7ee632) Ulf Slunga)  
+
+### Dependency updates
+
+- update forsakringskassan/.github digest to 28e041c (#6) ([a9c4e](https://github.com/Forsakringskassan/rimfrost-service-sid/commit/a9c4e8663bdd412) renovate[bot])  
+## rimfrost-1_3 (2026-11-07)
+
+### Dependency updates
+
+- update forsakringskassan/.github digest to cbc0db8 ([47575](https://github.com/Forsakringskassan/rimfrost-service-sid/commit/47575ddd395afdb) renovate[bot])  
 ## 0.1.3 (2026-11-01)
 
 ### Dependency updates
